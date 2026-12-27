@@ -1,6 +1,6 @@
 > **Archived, no longer maintained**
 >
-> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. i haven't tested it on the latest game patches.
+> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. it probably won't work on newer versions of The Sims 4.
 
 # Silk Processor - Compatible Off the Grid
 
