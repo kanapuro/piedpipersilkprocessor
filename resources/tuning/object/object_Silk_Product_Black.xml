@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<I c="GameObject" i="object" m="objects.game_object" n="PiedPiper:object_Silk_Product_Black" s="13126742033715056454">
+   <V n="_anim_overrides" t="enabled">
+    <U n="enabled">
+      <L n="params">
+        <U>
+          <T n="name">carryObject</T>
+          <V n="value" t="string">
+            <T n="string">harvestableHorizontal</T>
+          </V>
+        </U>
+      </L>
+    </U>
+  </V>
+  <U n="_components">
+    <V n="carryable" t="enabled">
+      <U n="enabled">
+        <V n="put_down_tuning" t="reference">
+          <L n="reference">
+            <U>
+              <T n="value">100448<!--PutDownStrategy_GardenFruit_Surface_OnLot--></T>
+            </U>
+          </L>
+        </V>
+      </U>
+    </V>
+    <V n="focus" t="enabled">
+      <U n="enabled">
+        <V n="_focus_score" t="globally">
+          <U n="globally">
+            <E n="base">LOW</E>
+          </U>
+        </V>
+      </U>
+    </V>
+    <V n="inventory_item" t="enabled">
+      <U n="enabled">
+        <T n="inventory_only">True</T>
+        <T n="remove_from_npc_inventory">True</T>
+        <L n="valid_inventory_types">
+          <E>SIM</E>
+          <E>MAILBOX</E>
+          <E>STORAGE_CHEST</E>
+          <E>CRAFT_SALES_TABLE_EP03</E>
+          <E>STORAGE_CHEST_DORM</E>
+          <E>PICNICBASKET</E>
+          <E>DELIVERY_BAG</E>
+        </L>
+      </U>
+    </V>
+    <V n="retail_component" t="enabled">
+      <V n="enabled" t="reference">
+        <T n="reference">110393<!--retailComponent_Default--></T>
+      </V>
+    </V>
+    <V n="state" t="enabled">
+      <U n="enabled">
+        <L n="states">
+          <U>
+            <L n="client_states">
+              <U>
+                <T n="key">32305<!--Marketable_HigherValue--></T>
+              </U>
+              <U>
+                <T n="key">32313<!--Marketable_NormalValue--></T>
+              </U>
+            </L>
+            <V n="default_value" t="reference">
+              <T n="reference">32313<!--Marketable_NormalValue--></T>
+            </V>
+          </U>
+          <U>
+            <L n="client_states">
+              <U>
+                <T n="key">35956<!--Materialistic_Admired--></T>
+              </U>
+              <U>
+                <T n="key">35957<!--Materialistic_YetToAdmire--></T>
+              </U>
+            </L>
+            <V n="default_value" t="reference">
+              <T n="reference">35957<!--Materialistic_YetToAdmire--></T>
+            </V>
+          </U>
+          <U>
+            <L n="client_states">
+              <U>
+                <T n="key">100570<!--EmotionEnvironment_Enabled--></T>
+              </U>
+              <U>
+                <T n="key">100571<!--EmotionEnvironment_Disabled--></T>
+              </U>
+            </L>
+            <V n="default_value" t="reference">
+              <T n="reference">100571<!--EmotionEnvironment_Disabled--></T>
+            </V>
+          </U>
+          <U>
+            <L n="client_states">
+              <U>
+                <T n="key">131794<!--Kelpto_Stolen_Object--></T>
+              </U>
+              <U>
+                <T n="key">131795<!--Klepto_Not_Stolen_Object--></T>
+              </U>
+            </L>
+            <V n="default_value" t="reference">
+              <T n="reference">131795<!--Klepto_Not_Stolen_Object--></T>
+            </V>
+          </U>
+          <U>
+            <L n="client_states">
+              <U>
+                <T n="key">239691<!--plopsy_Values_NotListed--></T>
+              </U>
+              <U>
+                <T n="key">239692<!--plopsy_Values_Listed--></T>
+              </U>
+              <U>
+                <T n="key">239693<!--plopsy_Values_ShipReady--></T>
+              </U>
+              <U>
+                <T n="key">241757<!--plopsy_Values_Purchased--></T>
+              </U>
+            </L>
+            <V n="default_value" t="reference">
+              <T n="reference">239691<!--plopsy_Values_NotListed--></T>
+            </V>
+          </U>
+        </L>
+      </U>
+    </V>
+    <V n="tooltip_component" t="enabled">
+      <U n="enabled">
+        <L n="custom_tooltips">
+          <U>
+            <L n="tooltip_fields">
+              <U>
+                <E n="key">recipe_name</E>
+                <U n="value">
+                  <V n="text" t="single">
+                    <T n="single">0x41A0F856<!--{0.ObjectCatalogName}--></T>
+                  </V>
+                  <V n="text_tokens" t="enabled">
+                    <U n="enabled">
+                      <L n="tokens">
+                        <V t="participant_type">
+                          <U n="participant_type">
+                            <V n="objects" t="from_participant">
+                              <U n="from_participant">
+                                <E n="participant">Object</E>
+                              </U>
+                            </V>
+                          </U>
+                        </V>
+                      </L>
+                    </U>
+                  </V>
+                </U>
+              </U>
+              <U>
+                <E n="key">subtext</E>
+                <U n="value">
+                  <V n="text" t="single">
+                    <T n="single">0xD6740541<!--{0.ObjectDescription}--></T>
+                  </V>
+                  <V n="text_tokens" t="enabled">
+                    <U n="enabled">
+                      <L n="tokens">
+                        <V t="participant_type">
+                          <U n="participant_type">
+                            <V n="objects" t="from_participant">
+                              <U n="from_participant">
+                                <E n="participant">Object</E>
+                              </U>
+                            </V>
+                          </U>
+                        </V>
+                      </L>
+                    </U>
+                  </V>
+                </U>
+              </U>
+            </L>
+          </U>
+        </L>
+      </U>
+    </V>
+  </U>
+  <L n="_super_affordances">
+    <T>239680<!--plopsy_List--></T>
+    <T>242149<!--si_SwipeIntoSimInventory_Plopsy_List--></T>
+    <T>13328<!--debug_Reset--></T>
+    <T>13326<!--debug_ObjectDestroy--></T>
+    <T>103888<!--cheat_set_as_head--></T>
+    <T>13983<!--sim-stand--></T>
+    <T>118357<!--si_Register_StandNearRegister--></T>
+    
+    <T>16567692655387335359<!--Pied Piper:SilkFarm_Sell_TextileFactory--></T>
+  </L>
+  <V t="literal" n="supported_posture_types">
+    <L n="literal">
+      <U>
+        <T n="posture_type">15537<!--posture_Stand--></T>
+      </U>
+    </L>
+  </V>
+  <U n="recycling_data">
+    <L n="recycling_values">
+      <U>
+        <E n="Bucks Type">RecycleBitsBucks</E>
+        <T n="Value">0.25</T>
+      </U>
+      <U>
+        <E n="Bucks Type">RecyclePiecesBucks</E>
+        <T n="Value">0.75</T>
+      </U>
+    </L>
+  </U>
+ </I>
