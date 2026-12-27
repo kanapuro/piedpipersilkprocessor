@@ -1,29 +1,35 @@
-# Silk Processor for off-the-grid lots
+# Silk Processor - Compatible Off the Grid
 
-My edit of PiedPiper's Silk Processor for The Sims 4. The processor turns raw silk from the Silk Farm into processed silk. You can then dye it in seven colors.
+Created 2/13/2024 · **Abandoned as of 7/29/2024**<br>
+The Sims 4 · 1.104 era
 
-## History
+i edited [Pied Piper's Silk Processor](https://www.patreon.com/PiedPiperSimland/posts/silk-processor-56459799) so i could use it on off-the-grid lots. you'll still need the dependencies listed on the original mod's page.
 
-| Milestone | Date |
-| --- | --- |
-| Earliest surviving copy of my edit | February 13, 2024 |
-| Last recorded package update | February 13, 2024 |
-| Support discontinued | July 29, 2024 |
-| Source archive rebuilt | December 27, 2026 |
+## my old updates
 
-The package dates to [The Sims 4 patch 1.104](https://forums.ea.com/discussions/the-sims-4-mods-and-custom-content-en/mod-and-cc-issues-discussion-and-support-1-104-jan-16-2024-game-update/9357548/replies/9357576). The exact build I played on is unknown. I stopped maintaining this edit in July. I have no later compatibility check on record.
+2/26: I would like to continue updating this mod and others to account for bugs, issues, and incompatibilities but I am unable to until I receive permission from PiedPiper & MiraiM to do so.
 
-## Build and install
+7/29: Due to lack of response from the original mod author, low quality of the dependencies, and lack of desire to play with this mod, it has been discontinued.
 
-Run `python build.py` with Python 3.10 or newer. The script creates `build/kanapuro_PiedPiper_SilkProcessor_OTG.package` using only the standard library.
+## download
 
-The original [PiedPiper](https://www.patreon.com/PiedPiperSimland) dependencies are still required and are separate downloads. Use one copy of the processor in your Mods folder. To check the edit, try steaming and dyeing silk on an off-the-grid lot in a separate save.
+[kanapuro_PiedPiper_SilkProcessor_OTG.package](original/kanapuro_PiedPiper_SilkProcessor_OTG.package)
 
-## Editing the processor
+put the `.package` file in your Sims 4 Mods folder. i'm no longer updating this one.
 
-- Start with `resources/tuning/object/object_SilkProcessor.xml` for the object and its interactions.
-- The `interaction` and `recipe` folders under `resources/tuning` contain the crafting steps and recipes.
-- The package uses the same 37 strings in all 18 language tables. Edit `resources/strings.json` to change them together.
-- `resources/textures` contains the DDS files. Other object resources remain in their original binary formats under `resources/binary`, grouped by type ID.
+## notes / tou
 
-The rebuilt package matched all 177 original resources after decompression. The resource IDs in `index.json` keep references between objects, recipes and interactions intact.
+- please do not repost my mods without credit & consent
+- you are free to share my mod files as long as you ensure they're up to date and safe :3
+- i prefer to be contacted on discord (@kanapuro) if there are any issues with my mods
+- i am not well experienced with modding the sims 4, so updates/fixes may take a little while
+- please don't use my mods alongside illegal or immoral content
+
+<details>
+<summary>if you want to edit the mod</summary>
+
+the [processor](resources/tuning/object/object_SilkProcessor.xml), [interactions](resources/tuning/interaction) and [recipes](resources/tuning/recipe) are separate XML files. the in-game text is in [strings.json](resources/strings.json).
+
+run `python build.py` with Python 3.10 or newer. your edited package goes in `build/`, so the original stays untouched.
+
+</details>
